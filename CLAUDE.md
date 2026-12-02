@@ -55,6 +55,7 @@ The repository root is the Cultural Capital site (culturalcapital.world), deploy
 | `/thoughts/<slug>/` | `thoughts/<slug>/index.html` | one essay (generated from `thoughts/essays/<slug>.md`) |
 | `/works`, `/works/` | none | 307 to `/#works` in `vercel.json` (there is no works page) |
 | `/works/pallas/` | `works/pallas/` | Pallas |
+| `/works/karamo/` | `works/karamo/index.html` | Karamo Carryall Brief (N 003): the bag's page, self-contained (see ROADMAP 2026-12-01) |
 
 Shared by the site pages and Pallas: `ds/` (the Cultural Capital design tokens, at the root since 2026-10-27; linked as `/ds/styles.css`; never edit values). Site code is in `site/`: `site.css` (header, footer, the design system's TextLink and Label as classes, Home and About styles), `site.js` (`window.CulturalCapital`: header shrink past 24 px, the typed-line helper, the 720 px breakpoint), `home.js` (the statement typed by scroll, the television screen), `about.js` (the 600vh scroll stage), `assets/pallas-tv.png`. The site pages are plain HTML at the root with root-absolute paths (`/site/…`, `/ds/…`).
 

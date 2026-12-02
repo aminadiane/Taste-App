@@ -201,6 +201,13 @@ Scaling to 100 books: (1) add each book to `books` and its passages to `passages
 - [~] Responsive behaviour of the TV and the paperback on phones and tablets (2026-10-21): tested at 320, 375, 390, 430 and 768 px and in landscape, with no horizontal scrolling and nothing clipped. TV buttons have 44 px touch areas. Reading on phones in portrait: one page at a time, approved and built 2026-10-21 (`docs/proposals/mobile-book.md`).
 - [x] Lazy-load stills (2026-10-21): the current still, its neighbours and the next one load at once, and the rest load when the browser is idle. Tested in the pane: 3 requests at start instead of 89, both images of the like swipe fully loaded, all 89 loaded in the background.
 
+## Karamo Carryall Brief, N 003 (2026-12-01, `feature/karamo`)
+
+- New page `works/karamo/index.html` (served at `/works/karamo/`): the Karamo intro (four lines, VHS static between them, about 7.5 s, ending dimmed over the model photo and fading out; scrolling fades it early), then the front and back pair, the photo of the two men, and the three views (front, interior, strap down). Designed in Claude Design ("Handbag website redesign", artboard Main) and approved by the owner in chat. Self-contained: its own styles and script, Archivo from Google Fonts, photos in `works/karamo/img/` (product photo backgrounds whitened to sit on the page).
+- Home: an N 003 entry above the essays, built from the approved "culturalcapital.world homepage entry (N 003)" artboard: title "karamo / carryall brief", the bag on white (`/site/assets/karamo.jpg`), kicker OBJECT · LEATHER GOODS · MENSWEAR, the owner's two-line description, and "Meet the Karamo Carryall Brief". Title, photo and button all link to `/works/karamo/` in the same tab.
+- `#works` now marks the newest work (Karamo); Pallas's section is `id="pallas"`. `tests/thoughts.test.js` checks essays sit above `id="pallas"`. New essays are still written between the thoughts markers, below Karamo.
+- Open: the kicker words and the DEC 2026 date are placeholders to confirm; `check-site.js` does not scan `works/karamo/` (it only follows `works/pallas/`).
+
 ## Known bugs and limitations
 
 | # | Issue | Status |

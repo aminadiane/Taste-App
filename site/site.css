@@ -81,6 +81,16 @@ html[data-page="about"] .cc-header{background:#000;color:#fff;transition:padding
 .home-works__enter{margin-top:clamp(28px,3vw,40px)}
 .cc-textlink--enter{font-size:13px;letter-spacing:.12em;padding-bottom:5px}
 
+/* Karamo (N 003): the newest work, at the top of the works list. The title runs to two lines, so it is set
+   smaller than a one-word title; the photo is a link like the title and the button. */
+.home-works + .home-essay{margin-top:clamp(160px,18vw,280px)}
+.home-works__title--karamo{font-size:clamp(40px,7.5vw,128px);line-height:.95;letter-spacing:-.03em;text-align:center;white-space:nowrap}
+.home-karamo__photo{display:block;width:100%;max-width:900px;margin-top:clamp(32px,5vw,72px);transition:opacity var(--dur-base) var(--ease-out)}
+.home-karamo__photo:hover{opacity:.88}
+.home-karamo__photo img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.home-karamo__text{max-width:none}
+@media (max-width:719.98px){.home-works__title--karamo{font-size:10vw}.home-karamo__text{max-width:44ch}}
+
 /* The television and its screen: VT323 on #1c2fa6, scanlines, a rolling band, a highlight. */
 .tv{position:relative;width:100%;max-width:900px;margin-top:clamp(8px,1.5vw,24px)}
 .tv__img{display:block;width:100%;height:auto;mix-blend-mode:multiply}

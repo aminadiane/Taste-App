@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karamo Carryall Brief — Cultural Capital</title>
+<meta name="description" content="Too sharp for a backpack. Too versatile for a briefcase. The Karamo Carryall Brief, from Cultural Capital.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+  :root{--white:#ffffff;--ink:#0b0b0b;--text-body:#4a4a48;--edge:28px;--gutter:0px;--header-h:56px;
+    --font-sans:"Archivo","Helvetica Neue",Arial,sans-serif;--weight-regular:400;--weight-bold:600}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--white);color:var(--ink);font-family:var(--font-sans)}
+  img{display:block;width:100%;height:auto}
+  .hdr{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--header-h);padding:0 var(--edge);display:flex;align-items:center;color:#fff;mix-blend-mode:difference;pointer-events:none}
+  .wm{font-family:"Archivo",var(--font-sans);font-variation-settings:"wdth" 125;font-stretch:125%;font-weight:600;letter-spacing:-.01em;font-size:14px}
+  .hero{position:relative;height:100vh;min-height:560px;background:#fff}
+  .hero img{width:100%;height:100%;object-fit:contain}
+  .pair{display:grid;grid-template-columns:1fr 1fr}
+  .pair img{aspect-ratio:4/5;object-fit:contain;background:#fff}
+  .men{padding-top:120px}
+  .views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-top:120px}
+  .views figure{margin:0;display:flex;flex-direction:column;gap:20px}
+  .views img{aspect-ratio:4/5;object-fit:contain;background:#fff}
+  .views p{margin:0;padding:0 var(--edge);max-width:36em;font-size:14px;line-height:1.55;color:var(--text-body)}
+  footer{padding:160px var(--edge) var(--edge)}
+  footer .wm{display:block;font-size:clamp(44px,7vw,100px);line-height:.9;letter-spacing:-.02em}
+  @media (max-width:767px){
+    :root{--edge:14px}
+    .hero{height:auto;min-height:0}.hero img{aspect-ratio:1888/2258;object-fit:cover}
+    .pair img{aspect-ratio:2/3}
+    .men{padding-top:72px}
+    .views{grid-template-columns:1fr;gap:40px;padding-top:72px}
+    .views img{aspect-ratio:1/1}
+    footer{padding-top:120px}
+  }
+    /* Intro reel, 8s. Phrases 1, 2 and 4 hit like highlight-reel cuts (on, off, on, hold); 3 is the breather: no flicker, smaller, slow fade. Long empty beats between every phrase. Type is the wordmark's: Archivo Expanded (wdth 125). */
+    .cc-intro{position:absolute;top:0;left:0;right:0;z-index:70;overflow:hidden;background:var(--white);animation:cc-intro-out 8s linear both}
+    .cc-intro p{position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 var(--edge);font-family:"Archivo",var(--font-sans);font-variation-settings:"wdth" 125;font-stretch:125%;color:var(--ink);opacity:0;text-wrap:balance;text-transform:lowercase}
+    .cc-hit{font-size:var(--intro-xl);font-weight:700;letter-spacing:-.02em;line-height:1.02}
+    .cc-p1{animation:cc-p1 8s linear both,cc-g1 8s linear both}
+    .cc-p2{animation:cc-p2 8s linear both,cc-g2 8s linear both}
+    .cc-p3{color:var(--text-body)!important;font-size:var(--intro-sm);font-weight:500;letter-spacing:0;animation:cc-p3 8s linear both}
+    .cc-p4{font-size:var(--intro-lg);font-weight:500;letter-spacing:-.02em;line-height:1.05;animation:cc-p4 8s linear both,cc-g4 8s linear both}
+    .cc-p4 strong{font-weight:900;display:block;text-transform:uppercase}
+    .cc-static{position:absolute;inset:0;z-index:2;background:#7a7a78;opacity:0;overflow:hidden;animation:cc-static 8s linear both}
+    .cc-static svg{position:absolute;left:-10%;top:-10%;width:120%;height:120%;opacity:.7;mix-blend-mode:screen;animation:cc-snow .24s steps(4) infinite}
+    .cc-static::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)}
+    .cc-static i{position:absolute;left:0;right:0;height:14%;background:linear-gradient(180deg,transparent,rgba(255,255,255,.28) 40%,rgba(255,255,255,.5) 50%,rgba(255,255,255,.28) 60%,transparent);animation:cc-roll .7s linear infinite}
+    @keyframes cc-snow{0%{transform:translate(0,0)}25%{transform:translate(-4%,3%)}50%{transform:translate(3%,-5%)}75%{transform:translate(-2%,-2%)}100%{transform:translate(4%,4%)}}
+    @keyframes cc-roll{0%{top:-15%}100%{top:105%}}
+    @keyframes cc-p1{0%{opacity:0}5.25%{opacity:0}5.625%{opacity:1}6.0%{opacity:1}6.375%{opacity:0.25}6.5%{opacity:0.25}6.875%{opacity:1}7.25%{opacity:1}7.625%{opacity:0.25}7.75%{opacity:0.25}8.125%{opacity:1}19.625%{opacity:1}20.0%{opacity:0}100%{opacity:0}}
+    @keyframes cc-p2{0%{opacity:0}25.875%{opacity:0}26.25%{opacity:1}26.625%{opacity:1}27.0%{opacity:0.25}27.125%{opacity:0.25}27.5%{opacity:1}27.875%{opacity:1}28.25%{opacity:0.25}28.375%{opacity:0.25}28.75%{opacity:1}40.25%{opacity:1}40.625%{opacity:0}100%{opacity:0}}
+    @keyframes cc-p3{0%,45.625%{opacity:0;transform:translateY(6px)}50.625%,62.5%{opacity:1;transform:none}62.75%,100%{opacity:0;transform:none}}
+    @keyframes cc-static{0%{opacity:0}0.25%{opacity:0}0.625%{opacity:0.82}1.25%{opacity:0.82}1.625%{opacity:0.45}1.625%{opacity:0.45}2.0%{opacity:0.82}2.25%{opacity:0.82}2.625%{opacity:0.45}2.625%{opacity:0.45}3.0%{opacity:0.82}4.0%{opacity:0.82}4.375%{opacity:0}20.25%{opacity:0}20.625%{opacity:0.82}21.25%{opacity:0.82}21.625%{opacity:0.45}21.625%{opacity:0.45}22.0%{opacity:0.82}22.25%{opacity:0.82}22.625%{opacity:0.45}22.625%{opacity:0.45}23.0%{opacity:0.82}24.0%{opacity:0.82}24.375%{opacity:0}40.875%{opacity:0}41.25%{opacity:0.82}41.875%{opacity:0.82}42.25%{opacity:0.45}42.25%{opacity:0.45}42.625%{opacity:0.82}42.875%{opacity:0.82}43.25%{opacity:0.45}43.25%{opacity:0.45}43.625%{opacity:0.82}44.0%{opacity:0.82}44.375%{opacity:0}62.75%{opacity:0}63.125%{opacity:0.82}63.75%{opacity:0.82}64.125%{opacity:0.45}64.125%{opacity:0.45}64.5%{opacity:0.82}64.75%{opacity:0.82}65.125%{opacity:0.45}65.125%{opacity:0.45}65.5%{opacity:0.82}65.875%{opacity:0.82}66.25%{opacity:0}66.875%{opacity:0}67.25%{opacity:0.82}67.875%{opacity:0.82}68.25%{opacity:0.45}68.25%{opacity:0.45}68.625%{opacity:0.82}68.875%{opacity:0.82}69.25%{opacity:0.45}69.25%{opacity:0.45}69.625%{opacity:0.82}69.625%{opacity:0.82}70.0%{opacity:0}100%{opacity:0}}
+    @keyframes cc-g1{0%{transform:none;text-shadow:none}5.575%{transform:none;text-shadow:none}5.625%{transform:translateX(-7px);text-shadow:5px 0 rgba(255,0,64,.85),-5px 0 rgba(0,210,255,.85)}6.125%{transform:translateX(5px) skewX(-6deg);text-shadow:-4px 0 rgba(255,0,64,.85),4px 0 rgba(0,210,255,.85)}6.625%{transform:translateX(-2px);text-shadow:2px 0 rgba(255,0,64,.6),-2px 0 rgba(0,210,255,.6)}7.375%{transform:none;text-shadow:none}17.45%{transform:none;text-shadow:none}17.5%{transform:translateX(-7px);text-shadow:5px 0 rgba(255,0,64,.85),-5px 0 rgba(0,210,255,.85)}18.0%{transform:translateX(5px) skewX(-6deg);text-shadow:-4px 0 rgba(255,0,64,.85),4px 0 rgba(0,210,255,.85)}18.5%{transform:translateX(-2px);text-shadow:2px 0 rgba(255,0,64,.6),-2px 0 rgba(0,210,255,.6)}19.25%{transform:none;text-shadow:none}100%{transform:none;text-shadow:none}}
+    @keyframes cc-g2{0%{transform:none;text-shadow:none}26.2%{transform:none;text-shadow:none}26.25%{transform:translateX(-7px);text-shadow:5px 0 rgba(255,0,64,.85),-5px 0 rgba(0,210,255,.85)}26.75%{transform:translateX(5px) skewX(-6deg);text-shadow:-4px 0 rgba(255,0,64,.85),4px 0 rgba(0,210,255,.85)}27.25%{transform:translateX(-2px);text-shadow:2px 0 rgba(255,0,64,.6),-2px 0 rgba(0,210,255,.6)}28.0%{transform:none;text-shadow:none}38.075%{transform:none;text-shadow:none}38.125%{transform:translateX(-7px);text-shadow:5px 0 rgba(255,0,64,.85),-5px 0 rgba(0,210,255,.85)}38.625%{transform:translateX(5px) skewX(-6deg);text-shadow:-4px 0 rgba(255,0,64,.85),4px 0 rgba(0,210,255,.85)}39.125%{transform:translateX(-2px);text-shadow:2px 0 rgba(255,0,64,.6),-2px 0 rgba(0,210,255,.6)}39.875%{transform:none;text-shadow:none}100%{transform:none;text-shadow:none}}
+    @keyframes cc-g4{0%{transform:none;text-shadow:none}70.575%{transform:none;text-shadow:none}70.625%{transform:translateX(-7px);text-shadow:5px 0 rgba(255,0,64,.85),-5px 0 rgba(0,210,255,.85)}71.125%{transform:translateX(5px) skewX(-6deg);text-shadow:-4px 0 rgba(255,0,64,.85),4px 0 rgba(0,210,255,.85)}71.625%{transform:translateX(-2px);text-shadow:2px 0 rgba(255,0,64,.6),-2px 0 rgba(0,210,255,.6)}72.375%{transform:none;text-shadow:none}75.575%{transform:none;text-shadow:none}75.625%{transform:translateX(-7px);text-shadow:5px 0 rgba(255,0,64,.85),-5px 0 rgba(0,210,255,.85)}76.125%{transform:translateX(5px) skewX(-6deg);text-shadow:-4px 0 rgba(255,0,64,.85),4px 0 rgba(0,210,255,.85)}76.625%{transform:translateX(-2px);text-shadow:2px 0 rgba(255,0,64,.6),-2px 0 rgba(0,210,255,.6)}77.375%{transform:none;text-shadow:none}100%{transform:none;text-shadow:none}}
+    @keyframes cc-p4{0%{opacity:0}70.25%{opacity:0}70.625%{opacity:1}71.0%{opacity:1}71.375%{opacity:0.25}71.5%{opacity:0.25}71.875%{opacity:1}72.25%{opacity:1}72.625%{opacity:0.25}72.75%{opacity:0.25}73.125%{opacity:1}100%{opacity:1}}
+    @keyframes cc-intro-out{0%,85.0%{opacity:1;visibility:visible}92.5%,100%{opacity:0;visibility:hidden}}
+    /* Two endings for the last line. Quick fade: the whole intro clears in a quarter second. Dim over photo: the white drops away, the line dims over the photo and fades away completely on its own. */
+    .cc-intro.cc-end-fade{animation:cc-out-fast 8s linear both}
+    .cc-intro.cc-end-dim{pointer-events:none;animation:cc-bg-clear 8s linear both}
+    .cc-end-dim .cc-p4 span{mix-blend-mode:multiply;animation:cc-dim 8s linear both}
+    @keyframes cc-out-fast{0%,82.5%{opacity:1;visibility:visible}85.0%,100%{opacity:0;visibility:hidden}}
+    @keyframes cc-bg-clear{0%,81.25%{background-color:#ffffff}91.25%,100%{background-color:rgba(255,255,255,0)}}
+    @keyframes cc-dim{0%,81.25%{opacity:1}93.75%,100%{opacity:0}}
+    /* In this preview the intro covers exactly one screen. */
+    .cc-intro{height:100vh;min-height:560px;--intro-xl:clamp(30px,4.4vw,64px);--intro-lg:clamp(28px,4.2vw,60px);--intro-sm:clamp(15px,1.4vw,20px)}
+    @media (prefers-reduced-motion: reduce){.cc-intro{display:none}}
+</style>
+</head>
+<body>
+<header class="hdr"><span class="wm">Cultural Capital</span></header>
+<main>
+  <section class="hero">
+    <img src="img/hero.jpg" alt="Model striding, carrying the Karamo Carryall Brief, on seamless white">
+    <div class="cc-intro cc-end-dim" role="img" aria-label="Too sharp for a backpack. Too versatile for a briefcase. The perfect men's bag has finally arrived. Meet the Karamo Carryall Brief.">
+      <p class="cc-hit cc-p1" aria-hidden="true">Too sharp for a backpack</p>
+      <p class="cc-hit cc-p2" aria-hidden="true">Too versatile for a briefcase</p>
+      <p class="cc-p3" aria-hidden="true">The perfect men's bag has finally arrived</p>
+      <div class="cc-static" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><filter id="cc-noise"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#cc-noise)"></rect></svg><i></i></div>
+      <p class="cc-p4" aria-hidden="true"><span>Meet the <strong>Karamo Carryall Brief</strong></span></p>
+    </div>
+  </section>
+  <section class="pair">
+    <img src="img/front.jpg" alt="Karamo Carryall Brief, front, strap across">
+    <img src="img/back.jpg" alt="Karamo Carryall Brief, back">
+  </section>
+  <section class="men">
+    <img src="img/two-men.jpg" alt="Two men seen from behind, each carrying the Karamo Carryall Brief">
+  </section>
+  <section class="views">
+    <figure><img src="img/front.jpg" alt="Karamo Carryall Brief, front, strap across"></figure>
+    <figure><img src="img/interior.jpg" alt="Karamo Carryall Brief, open, showing the lined interior"></figure>
+    <figure><img src="img/strap-down.jpg" alt="Karamo Carryall Brief, strap down"></figure>
+  </section>
+</main>
+<footer><span class="wm">Cultural Capital</span></footer>
+<script>
+  // Once the visitor starts scrolling, the dimmed last line fades out completely
+  // (gone by the time they have scrolled a quarter of the screen).
+  (function(){
+    var intro=document.querySelector('.cc-intro'); if(!intro) return;
+    function update(){
+      var gone=Math.max(window.innerHeight*0.25,120);
+      var o=Math.max(0,1-window.scrollY/gone);
+      intro.style.opacity=o.toFixed(3);
+      intro.style.visibility=o===0?'hidden':'';
+    }
+    window.addEventListener('scroll',update,{passive:true});
+    update();
+  })();
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

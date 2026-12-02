@@ -70,7 +70,8 @@ test('the Bronx essay: title, byline and the three pull quotes before the right 
 
 test('the home page lists every essay above Pallas, newest first', () => {
   const home = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-  const works = home.indexOf('id="works"');
+  // Pallas's section is id="pallas" since Karamo (N 003) took the #works anchor as the newest work.
+  const works = home.indexOf('id="pallas"');
   const at = essays.map((e) => home.indexOf(`id="${e.slug}"`));
   at.forEach((p) => assert.ok(p > 0 && p < works));
   for (let i = 1; i < at.length; i++) assert.ok(at[i - 1] < at[i]);
